@@ -303,7 +303,6 @@ a.pref{color:var(--teal); text-decoration:none; border-bottom:1px solid rgba(79,
 <style>
 .home{max-width:1160px; margin:0 auto; padding:clamp(56px,11vh,120px) clamp(20px,6vw,88px) 72px}
 .home .top{display:flex; justify-content:space-between; align-items:baseline; gap:16px; font-size:15px; color:var(--faint)}
-.home .top .ver{color:var(--dim)}
 .home h1{font-size:clamp(64px,13vw,118px); font-weight:600; letter-spacing:-.045em; line-height:1; margin:22px 0 0}
 .home .intro{font-size:18px; color:var(--dim); margin-top:22px; max-width:46ch; line-height:1.65}
 .cp-trks{display:grid; grid-template-columns:1fr 1fr; gap:0 56px; margin-top:64px}
@@ -312,11 +311,10 @@ a.pref{color:var(--teal); text-decoration:none; border-bottom:1px solid rgba(79,
 .cp-trk .ko{font-size:15px; color:var(--faint); margin-top:4px}
 .cp-trk .cp-say{font-size:16px; color:var(--dim); margin-top:18px; line-height:1.65; min-height:3.3em}
 .cp-docs{margin-top:28px}
-.cp-docs li{display:grid; grid-template-columns:1fr auto auto; align-items:center; gap:18px; padding:16px 0; border-top:1px solid var(--line)}
+.cp-docs li{display:grid; grid-template-columns:1fr auto; align-items:center; gap:18px; padding:16px 0; border-top:1px solid var(--line)}
 .cp-docs li:last-child{border-bottom:1px solid var(--line)}
 .cp-docs .name{font-size:19px; font-weight:600; color:var(--ink); text-decoration:none}
 .cp-docs .name:hover{color:var(--acc)}
-.cp-docs .pages{font-size:14px; color:var(--faint); font-variant-numeric:tabular-nums}
 .cp-docs .pdf{font-size:14px; color:var(--dim); text-decoration:none; border:1px solid var(--line2); border-radius:6px; padding:5px 12px}
 .cp-docs .pdf:hover{border-color:var(--acc); color:var(--ink)}
 .home .foot{display:flex; flex-wrap:wrap; gap:10px 28px; margin-top:72px; padding-top:22px; border-top:1px solid var(--line); font-size:15px; color:var(--faint)}
@@ -330,7 +328,7 @@ a.pref{color:var(--teal); text-decoration:none; border-bottom:1px solid rgba(79,
 </head>
 <body>
 <main class="home">
-  <div class="top"><span>Portfolio · Resume</span><span class="ver">v1.1 · 2026.12.05</span></div>
+  <div class="top"><span>Portfolio · Resume</span></div>
   <h1>박현호</h1>
   <p class="intro">개발과 기획, 두 갈래로 정리한 포트폴리오와 이력서입니다.<br>제목을 누르면 웹에서 바로 열리고, PDF 로도 받을 수 있습니다.</p>
 
@@ -340,8 +338,8 @@ a.pref{color:var(--teal); text-decoration:none; border-bottom:1px solid rgba(79,
       <div class="ko">게임 클라이언트 개발</div>
       <p class="cp-say">게임 시스템을 이해하고 설계해 다양한 상상을 현실로 구현하고,<br>그 결과를 타 직군이 직접 다룰 수 있는 환경까지 제작하는 개발자</p>
       <ul class="cp-docs">
-        <li><a class="name" href="GameDev/portfolio.html">포트폴리오</a><span class="pages">32쪽</span><a class="pdf" href="GameDev/portfolio.pdf" aria-label="개발 포트폴리오 PDF">PDF</a></li>
-        <li><a class="name" href="GameDev/resume.html">이력서</a><span class="pages">3쪽</span><a class="pdf" href="GameDev/resume.pdf" aria-label="개발 이력서 PDF">PDF</a></li>
+        <li><a class="name" href="GameDev/portfolio.html">포트폴리오</a><a class="pdf" href="GameDev/portfolio.pdf" aria-label="개발 포트폴리오 PDF">PDF</a></li>
+        <li><a class="name" href="GameDev/resume.html">이력서</a><a class="pdf" href="GameDev/resume.pdf" aria-label="개발 이력서 PDF">PDF</a></li>
       </ul>
     </section>
 
@@ -350,8 +348,8 @@ a.pref{color:var(--teal); text-decoration:none; border-bottom:1px solid rgba(79,
       <div class="ko">게임 콘텐츠 기획</div>
       <p class="cp-say">게임 시스템을 이해하고 구현해 온 경험으로<br>상상을 조건 · 수치 · 예외까지 설계하는 기획자</p>
       <ul class="cp-docs">
-        <li><a class="name" href="GameDesign/portfolio.html">포트폴리오</a><span class="pages">15쪽</span><a class="pdf" href="GameDesign/portfolio.pdf" aria-label="기획 포트폴리오 PDF">PDF</a></li>
-        <li><a class="name" href="GameDesign/resume.html">이력서</a><span class="pages">2쪽</span><a class="pdf" href="GameDesign/resume.pdf" aria-label="기획 이력서 PDF">PDF</a></li>
+        <li><a class="name" href="GameDesign/portfolio.html">포트폴리오</a><a class="pdf" href="GameDesign/portfolio.pdf" aria-label="기획 포트폴리오 PDF">PDF</a></li>
+        <li><a class="name" href="GameDesign/resume.html">이력서</a><a class="pdf" href="GameDesign/resume.pdf" aria-label="기획 이력서 PDF">PDF</a></li>
       </ul>
     </section>
   </div>
