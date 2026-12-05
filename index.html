@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>박현호 · Portfolio</title>
+<title>박현호 · Portfolio · Resume</title>
 <style>
 @font-face{
   font-family:"Pretendard";
@@ -301,39 +301,66 @@ a.pref{color:var(--teal); text-decoration:none; border-bottom:1px solid rgba(79,
 .tbl td.m a.pref{font-weight:600}
 </style>
 <style>
-.home{max-width:720px; margin:0 auto; padding:96px 16px 64px}
-.home h1{font-size:40px; font-weight:600; letter-spacing:-.02em; margin:0}
-.home .role{color:var(--dim); font-size:18px; margin-top:8px}
-.home .grp{margin-top:48px; border-top:1px solid var(--line); padding-top:24px}
-.home .grp h2{font-size:15px; font-weight:600; color:var(--teal); margin:0 0 16px; letter-spacing:.04em}
-.home .grp.plan h2{color:var(--purple)}
-.home ul{list-style:none; margin:0; padding:0; display:grid; grid-template-columns:1fr 1fr; gap:12px}
-.home .doc{padding:20px 22px; background:var(--panel); border:1px solid var(--line); border-radius:10px; color:var(--ink); font-size:18px}
-.home .doc .t span{display:block; color:var(--faint); font-size:13px; margin-top:6px}
-.home .doc .fmt{display:flex; gap:8px; margin-top:14px}
-.home .doc .fmt a{flex:1; text-align:center; padding:8px 0; border:1px solid var(--line); border-radius:8px; color:var(--ink); text-decoration:none; font-size:14px; letter-spacing:.04em}
-.home .doc .fmt a:hover{border-color:var(--line2); background:var(--panel2)}
-@media (max-width:560px){.home ul{grid-template-columns:1fr}.home{padding-top:56px}}
+.home{max-width:1160px; margin:0 auto; padding:clamp(56px,11vh,120px) clamp(20px,6vw,88px) 72px}
+.home .top{display:flex; justify-content:space-between; align-items:baseline; gap:16px; font-size:15px; color:var(--faint)}
+.home .top .ver{color:var(--dim)}
+.home h1{font-size:clamp(64px,13vw,118px); font-weight:600; letter-spacing:-.045em; line-height:1; margin:22px 0 0}
+.home .intro{font-size:18px; color:var(--dim); margin-top:22px; max-width:46ch; line-height:1.65}
+.cp-trks{display:grid; grid-template-columns:1fr 1fr; gap:0 56px; margin-top:64px}
+.cp-trk{--acc:var(--teal); border-top:2px solid var(--acc); padding-top:26px}
+.cp-trk h2{font-size:28px; font-weight:600; letter-spacing:-.02em; line-height:1.25; color:var(--ink)}
+.cp-trk .ko{font-size:15px; color:var(--faint); margin-top:4px}
+.cp-trk .cp-say{font-size:16px; color:var(--dim); margin-top:18px; line-height:1.65; min-height:3.3em}
+.cp-docs{margin-top:28px}
+.cp-docs li{display:grid; grid-template-columns:1fr auto auto; align-items:center; gap:18px; padding:16px 0; border-top:1px solid var(--line)}
+.cp-docs li:last-child{border-bottom:1px solid var(--line)}
+.cp-docs .name{font-size:19px; font-weight:600; color:var(--ink); text-decoration:none}
+.cp-docs .name:hover{color:var(--acc)}
+.cp-docs .pages{font-size:14px; color:var(--faint); font-variant-numeric:tabular-nums}
+.cp-docs .pdf{font-size:14px; color:var(--dim); text-decoration:none; border:1px solid var(--line2); border-radius:6px; padding:5px 12px}
+.cp-docs .pdf:hover{border-color:var(--acc); color:var(--ink)}
+.home .foot{display:flex; flex-wrap:wrap; gap:10px 28px; margin-top:72px; padding-top:22px; border-top:1px solid var(--line); font-size:15px; color:var(--faint)}
+.home .foot a{color:var(--dim); text-decoration:none; border-bottom:1px solid var(--line2)}
+.home .foot a:hover{color:var(--ink)}
+@media (max-width:760px){
+  .cp-trks{grid-template-columns:1fr; gap:48px}
+  .cp-trk .cp-say{min-height:0}
+}
 </style>
 </head>
 <body>
 <main class="home">
+  <div class="top"><span>Portfolio · Resume</span><span class="ver">v1.1 · 2026.12.05</span></div>
   <h1>박현호</h1>
-  <div class="role">Game Programmer · Game Content Planner</div>
-  <section class="grp dev">
-    <h2>GAME PROGRAMMER</h2>
-    <ul>
-      <li class="doc"><div class="t">포트폴리오<span>32쪽</span></div><div class="fmt"><a href="GameDev/portfolio.html">HTML</a><a href="GameDev/portfolio.pdf">PDF</a></div></li>
-      <li class="doc"><div class="t">이력서<span>3쪽</span></div><div class="fmt"><a href="GameDev/resume.html">HTML</a><a href="GameDev/resume.pdf">PDF</a></div></li>
-    </ul>
-  </section>
-  <section class="grp plan">
-    <h2>GAME CONTENT PLANNER</h2>
-    <ul>
-      <li class="doc"><div class="t">포트폴리오<span>15쪽</span></div><div class="fmt"><a href="GameDesign/portfolio.html">HTML</a><a href="GameDesign/portfolio.pdf">PDF</a></div></li>
-      <li class="doc"><div class="t">이력서<span>2쪽</span></div><div class="fmt"><a href="GameDesign/resume.html">HTML</a><a href="GameDesign/resume.pdf">PDF</a></div></li>
-    </ul>
-  </section>
+  <p class="intro">개발과 기획, 두 갈래로 정리한 포트폴리오와 이력서입니다.<br>제목을 누르면 웹에서 바로 열리고, PDF 로도 받을 수 있습니다.</p>
+
+  <div class="cp-trks">
+    <section class="cp-trk cp-prog" aria-labelledby="t-dev">
+      <h2 id="t-dev">Game Programmer</h2>
+      <div class="ko">게임 클라이언트 개발</div>
+      <p class="cp-say">게임 시스템을 이해하고 설계해 다양한 상상을 현실로 구현하고,<br>그 결과를 타 직군이 직접 다룰 수 있는 환경까지 제작하는 개발자</p>
+      <ul class="cp-docs">
+        <li><a class="name" href="GameDev/portfolio.html">포트폴리오</a><span class="pages">32쪽</span><a class="pdf" href="GameDev/portfolio.pdf" aria-label="개발 포트폴리오 PDF">PDF</a></li>
+        <li><a class="name" href="GameDev/resume.html">이력서</a><span class="pages">3쪽</span><a class="pdf" href="GameDev/resume.pdf" aria-label="개발 이력서 PDF">PDF</a></li>
+      </ul>
+    </section>
+
+    <section class="cp-trk cp-cd" aria-labelledby="t-design">
+      <h2 id="t-design">Game Content Designer</h2>
+      <div class="ko">게임 콘텐츠 기획</div>
+      <p class="cp-say">게임 시스템을 이해하고 구현해 온 경험으로<br>상상을 조건 · 수치 · 예외까지 설계하는 기획자</p>
+      <ul class="cp-docs">
+        <li><a class="name" href="GameDesign/portfolio.html">포트폴리오</a><span class="pages">15쪽</span><a class="pdf" href="GameDesign/portfolio.pdf" aria-label="기획 포트폴리오 PDF">PDF</a></li>
+        <li><a class="name" href="GameDesign/resume.html">이력서</a><span class="pages">2쪽</span><a class="pdf" href="GameDesign/resume.pdf" aria-label="기획 이력서 PDF">PDF</a></li>
+      </ul>
+    </section>
+  </div>
+
+  <div class="foot">
+    <a href="mailto:lumenize960@gmail.com">lumenize960@gmail.com</a>
+    <a href="https://github.com/Park-Hyunho">github.com/Park-Hyunho</a>
+    <a href="https://github.com/Park-Hyunho/Career-Portfolio">이 페이지의 저장소 · 버전 기록</a>
+  </div>
 </main>
 </body>
 </html>
