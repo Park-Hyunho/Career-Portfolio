@@ -10,6 +10,8 @@
 |---|---|---|---|
 | Game Programmer | 포트폴리오 | [열기](https://park-hyunho.github.io/Career-Portfolio/GameDev/portfolio.html) | [받기](GameDev/portfolio.pdf) |
 | Game Programmer | 이력서 | [열기](https://park-hyunho.github.io/Career-Portfolio/GameDev/resume.html) | [받기](GameDev/resume.pdf) |
+| Game Programmer | 포트폴리오 요약판 | [열기](https://park-hyunho.github.io/Career-Portfolio/GameDev/summary/portfolio.html) | [받기](GameDev/summary/portfolio.pdf) |
+| Game Programmer | 이력서 요약판 | [열기](https://park-hyunho.github.io/Career-Portfolio/GameDev/summary/resume.html) | [받기](GameDev/summary/resume.pdf) |
 | Game Content Designer | 포트폴리오 | [열기](https://park-hyunho.github.io/Career-Portfolio/GameDesign/portfolio.html) | [받기](GameDesign/portfolio.pdf) |
 | Game Content Designer | 이력서 | [열기](https://park-hyunho.github.io/Career-Portfolio/GameDesign/resume.html) | [받기](GameDesign/resume.pdf) |
 
@@ -22,7 +24,8 @@ Career-Portfolio/
 ├── index.html        첫 화면 (두 갈래 문서 목록)
 ├── GameDev/          Game Programmer
 │   ├── portfolio.html · portfolio.pdf
-│   └── resume.html    · resume.pdf
+│   ├── resume.html    · resume.pdf
+│   └── summary/       요약판 (portfolio · resume)
 └── GameDesign/       Game Content Designer
     ├── portfolio.html · portfolio.pdf
     └── resume.html    · resume.pdf
