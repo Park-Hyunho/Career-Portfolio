@@ -433,7 +433,7 @@ a.pref{color:var(--teal); text-decoration:none; border-bottom:1px solid rgba(79,
       <line x1="660" y1="65" x2="712" y2="65" stroke="#5A6578" stroke-width="2" marker-end="url(#ag)"/>
       <rect x="720" y="30" width="340" height="70" rx="6" fill="rgba(79,214,201,.06)" stroke="rgba(79,214,201,.6)" stroke-width="1.5"/><text x="742" y="72" class="s tl">스킬 선택 · 성장</text><text x="1038" y="72" text-anchor="end" class="sm tl">신규 스킬 · 옵션</text>
       <line x1="1060" y1="65" x2="1112" y2="65" stroke="#5A6578" stroke-width="2" marker-end="url(#ag)"/>
-      <rect x="1120" y="30" width="300" height="70" rx="6" fill="#1A2130" stroke="#3A4456"/><text x="1142" y="72" class="s">보스</text><text x="1398" y="72" text-anchor="end" class="sm tl">불닭 = 보스 전용</text>
+      <rect x="1120" y="30" width="300" height="70" rx="6" fill="#1A2130" stroke="#3A4456"/><text x="1142" y="72" class="s">보스</text><text x="1398" y="72" text-anchor="end" class="sm tl">불닭 = 체력 최대 적</text>
       <line x1="1420" y1="65" x2="1472" y2="65" stroke="#5A6578" stroke-width="2" marker-end="url(#ag)"/>
       <rect x="1480" y="30" width="264" height="70" rx="6" fill="#1A2130" stroke="#3A4456"/><text x="1502" y="72" class="s">보상</text><text x="1722" y="72" text-anchor="end" class="sm">다음 스테이지</text>
     </svg>
@@ -505,9 +505,9 @@ a.pref{color:var(--teal); text-decoration:none; border-bottom:1px solid rgba(79,
 
     <div class="tl5">
       <div class="st5"><span class="k">V0 · 시작</span><b>회전 불새</b><p>잡몹 · 탄막까지 맡음</p></div>
-      <div class="st5"><span class="k">V1 ~ V2 · 좁힘</span><b>보스 · 네임드 전용</b><p>체력이 가장 높은 적만 노림</p><p class="why">다른 스킬과 역할이 겹침</p></div>
-      <div class="st5"><span class="k">V3 · 더함</span><b>돌진 · 실드 · 넉백</b><p>이동이 길어 빠른 적을 놓침</p><p class="why">실드로 탄막 제거 정체성 계승</p></div>
-      <div class="st5"><span class="k">V4 ~ V5 · 덜어냄</span><b>접근 속도 · 실드 제거</b><p>돌진은 동작이 어색함</p><p class="why">실드는 효과보다 딜 손실이 큼</p></div>
+      <div class="st5"><span class="k">V1 ~ V2 · 바꿔 봄</span><b>탄막 일괄 제거 → 불새 복귀</b><p>일정 시간마다 탄막을 한 번에 지움</p><p class="why">불새를 되돌리고 주기적으로 넓힘</p></div>
+      <div class="st5"><span class="k">V3 · 더함</span><b>돌진 · 실드</b><p>이동이 길어 빠른 적을 놓침</p><p class="why">불새 대신 실드로 탄막을 막음</p></div>
+      <div class="st5"><span class="k">V4 ~ V5 · 덜어냄</span><b>보스 · 네임드에 집중</b><p>돌진 제거 · 동작이 어색함</p><p class="why">실드 제거 · 효과보다 딜 손실이 큼</p></div>
       <div class="st5 on"><span class="k">V6 · 정리</span><b>휠윈드 + 따라 도는 불새</b><p>남은 문제 = 이동 중 공격 불가</p><p class="why">탄막 방어를 불새로 되살림</p></div>
     </div>
 
@@ -515,7 +515,7 @@ a.pref{color:var(--teal); text-decoration:none; border-bottom:1px solid rgba(79,
       <div class="judge" style="margin-top:0">
         <span class="jt ko">판단</span>
         <p>기능을 더하기 전에 <strong>스킬이 맡을 자리</strong>를 먼저 정함</p>
-        <p>역할이 겹치면 수치를 낮추기보다 <strong>역할을 나눔</strong> → 처음 버렸던 탄막 방어는 정체성으로 되살림</p>
+        <p>역할이 겹치면 수치를 낮추기보다 <strong>역할을 나눔</strong> → V5 에서 뺀 탄막 방어는 정체성이라 V6 에서 되살림</p>
       </div>
       <div class="dev" style="grid-template-columns:1fr"><div class="d tlb">
         <b>과제와 같은 생각</b>
@@ -737,7 +737,7 @@ a.pref{color:var(--teal); text-decoration:none; border-bottom:1px solid rgba(79,
   <div class="wrap">
     <nav class="prog" aria-label="포트폴리오 목차"><a href="#s2">프로필</a><a href="#s3">관통 주제</a><a href="#s4">Spekter Agency</a><a class="on" href="#s10">BandClub</a><a href="#s14">The Announcement</a><a href="#s16">기타 프로젝트</a></nav>
     <h2 class="t2">기획 데모 · 명세에서 데이터 칸으로</h2>
-    <p class="lede2">PM 이 AI 로 만든 지스타용 기획 데모 → <strong>동작하는 명세로만 보고</strong> 다시 구현 · 바뀔 값은 코드가 아니라 데이터 칸으로</p>
+    <p class="lede2">타 팀원이 AI 로 만든 지스타용 기획 데모 → <strong>동작하는 명세로만 보고</strong> 다시 구현 · 바뀔 값은 코드가 아니라 데이터 칸으로</p>
 
     <div class="g" style="grid-template-columns:460px 1fr; gap:56px; margin-top:40px; align-items:start">
       <div class="dev" style="grid-template-columns:1fr; gap:22px">
@@ -761,7 +761,7 @@ a.pref{color:var(--teal); text-decoration:none; border-bottom:1px solid rgba(79,
       <span class="jt ko">판단</span>
       <p>데모를 그대로 붙이지 않고, <strong>어떤 값을 기획이 직접 바꿀 칸으로 뺄지</strong>를 먼저 정함 → 칸 구성 · 칸 이름은 직접 승인</p>
     </div>
-    <p class="note" style="margin-top:22px; font-size:15px">기여 범위 · 본인 들여오는 기준 · 데이터 칸 설계 · 이식 승인 / 기획 데모 원본은 PM · 칸에 들어갈 값은 시트에서 채움</p>
+    <p class="note" style="margin-top:22px; font-size:15px">기여 범위 · 본인 들여오는 기준 · 데이터 칸 설계 · 이식 승인 / 기획 데모 원본은 타 팀원 · 칸에 들어갈 값은 시트에서 채움</p>
   </div>
 <div class="pageno">12 / 17</div></section></div>
 
@@ -867,7 +867,7 @@ a.pref{color:var(--teal); text-decoration:none; border-bottom:1px solid rgba(79,
       </div>
     </div>
 
-    <div class="mt16"><small class="faint">팀 요청을 AI 로 잇는 팀 전용 MCP · 업로드 전 검증 <a class="mono tl" href="#s15" style="text-decoration:none">→ 15</a></small></div>
+    <div class="mt16"><small class="faint">요청 창구는 Discord 포럼으로 시작해 지금은 Notion 보드로 운영 · 팀 요청을 AI 로 잇는 팀 전용 MCP · 업로드 전 검증 <a class="mono tl" href="#s15" style="text-decoration:none">→ 15</a></small></div>
   </div>
 <div class="pageno"><a href="#index" style="color:var(--teal); text-decoration:none">INDEX</a> &nbsp;·&nbsp; 14 / 17</div></section></div>
 
